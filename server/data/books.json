@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1",
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "genre": "Science Fiction",
+    "year": 1969,
+    "pages": 304,
+    "rating": 4.8,
+    "isbn": "978-0441478125",
+    "description": "A groundbreaking exploration of gender, politics, and identity on the planet Gethen, told through the eyes of a human envoy.",
+    "coverGradient": "linear-gradient(145deg, #1a1a2e 0%, #16213e 45%, #0f3460 100%)",
+    "accent": "#e94560"
+  },
+  {
+    "id": "2",
+    "title": "Piranesi",
+    "author": "Susanna Clarke",
+    "genre": "Fantasy",
+    "year": 2020,
+    "pages": 272,
+    "rating": 4.7,
+    "isbn": "978-1635575637",
+    "description": "A man journals his life inside an impossible house of halls and tides, slowly uncovering the mystery of his world and himself.",
+    "coverGradient": "linear-gradient(160deg, #2c1810 0%, #4a3728 50%, #1e3a2f 100%)",
+    "accent": "#c9a227"
+  },
+  {
+    "id": "3",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "Science Fiction",
+    "year": 2021,
+    "pages": 496,
+    "rating": 4.9,
+    "isbn": "978-0593135204",
+    "description": "An amnesiac astronaut wakes alone on a ship bound for another star—Earth’s last hope—and pieces together a desperate mission.",
+    "coverGradient": "linear-gradient(135deg, #0d1b2a 0%, #1b263b 40%, #415a77 100%)",
+    "accent": "#778da9"
+  },
+  {
+    "id": "4",
+    "title": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "genre": "Literary Fiction",
+    "year": 2021,
+    "pages": 303,
+    "rating": 4.5,
+    "isbn": "978-0593318171",
+    "description": "An Artificial Friend observes the family she serves with quiet devotion, questioning love, consciousness, and what it means to hope.",
+    "coverGradient": "linear-gradient(120deg, #fef9c3 0%, #fde68a 35%, #f59e0b 100%)",
+    "accent": "#92400e"
+  },
+  {
+    "id": "5",
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "genre": "Science Fiction",
+    "year": 2008,
+    "pages": 416,
+    "rating": 4.6,
+    "isbn": "978-0765382030",
+    "description": "First contact ripples through decades of Chinese history, physics, and a game that hides the fate of two civilizations.",
+    "coverGradient": "linear-gradient(180deg, #0c0c0c 0%, #1f2937 50%, #111827 100%)",
+    "accent": "#38bdf8"
+  },
+  {
+    "id": "6",
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "genre": "Mythology",
+    "year": 2018,
+    "pages": 393,
+    "rating": 4.8,
+    "isbn": "978-0316556347",
+    "description": "The witch of Aiaia claims her voice in a luminous retelling of Greek myth, exile, power, and transformation.",
+    "coverGradient": "linear-gradient(145deg, #3d0c0c 0%, #7c2d12 45%, #ea580c 100%)",
+    "accent": "#fcd34d"
+  },
+  {
+    "id": "7",
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "genre": "Science Fiction",
+    "year": 2008,
+    "pages": 416,
+    "rating": 4.6,
+    "isbn": "978-0765382030",
+    "description": "First contact ripples through decades of Chinese history, physics, and a game that hides the fate of two civilizations.",
+    "coverGradient": "linear-gradient(180deg, #0c0c0c 0%, #1f2937 50%, #111827 100%)",
+    "accent": "#38bdf8"
+  }
+]

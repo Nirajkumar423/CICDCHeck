@@ -1,0 +1,17 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# After first deploy, copy the service URL into Vercel as VITE_API_URL (no trailing slash).
+
+services:
+  - type: web
+    name: books-api
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/books
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

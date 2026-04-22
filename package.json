@@ -1,0 +1,11 @@
+{
+  "name": "cicdcheck-books",
+  "private": true,
+  "description": "Monorepo: cicdcheck (Vite UI) + server (Express). Vercel: Root Directory cicdcheck. Render: render.yaml.",
+  "scripts": {
+    "start:server": "npm --prefix server start",
+    "ci": "npm run ci:frontend && npm run ci:server",
+    "ci:frontend": "npm --prefix cicdcheck ci && npm --prefix cicdcheck run lint && npm --prefix cicdcheck run build",
+    "ci:server": "npm --prefix server ci && node --check server/index.js"
+  }
+}
