@@ -7,7 +7,7 @@ async function fetchBooks() {
   const res = await fetch(`${apiBase}/api/books`)
   if (!res.ok) throw new Error('Failed to load books')
   return res.json()
-}
+}   
 
 export default function App() {
   const [books, setBooks] = useState([])
